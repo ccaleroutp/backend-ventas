@@ -10,7 +10,7 @@
                 <goal>org.codehaus.mojo:exec-maven-plugin:3.6.3:exec</goal>
             </goals>
             <properties>
-                <exec.vmArgs>-DPASSWORD_DB_VENTAS=12345678</exec.vmArgs>
+                <exec.vmArgs>-DPASSWORD_BD=12345678</exec.vmArgs>
                 <exec.args>${exec.vmArgs} -classpath %classpath ${exec.mainClass} ${exec.appArgs}</exec.args>
                 <exec.appArgs></exec.appArgs>
                 <exec.mainClass>pe.edu.utp.backend.ventas.BackendVentasApplication</exec.mainClass>
@@ -27,7 +27,7 @@
                 <goal>org.codehaus.mojo:exec-maven-plugin:3.6.3:exec</goal>
             </goals>
             <properties>
-                <exec.vmArgs>-DPASSWORD_DB_VENTAS=12345678 -agentlib:jdwp=transport=dt_socket,server=n,address=${jpda.address}</exec.vmArgs>
+                <exec.vmArgs>-DPASSWORD_BD=12345678 -agentlib:jdwp=transport=dt_socket,server=n,address=${jpda.address}</exec.vmArgs>
                 <exec.args>${exec.vmArgs} -classpath %classpath ${exec.mainClass} ${exec.appArgs}</exec.args>
                 <exec.appArgs></exec.appArgs>
                 <exec.mainClass>pe.edu.utp.backend.ventas.BackendVentasApplication</exec.mainClass>
@@ -45,7 +45,7 @@
                 <goal>org.codehaus.mojo:exec-maven-plugin:3.6.3:exec</goal>
             </goals>
             <properties>
-                <exec.vmArgs>-DPASSWORD_DB_VENTAS=12345678</exec.vmArgs>
+                <exec.vmArgs>-DPASSWORD_BD=12345678</exec.vmArgs>
                 <exec.args>${exec.vmArgs} -classpath %classpath ${exec.mainClass} ${exec.appArgs}</exec.args>
                 <exec.mainClass>pe.edu.utp.backend.ventas.BackendVentasApplication</exec.mainClass>
                 <exec.executable>java</exec.executable>

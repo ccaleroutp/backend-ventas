@@ -19,9 +19,8 @@ import java.math.BigDecimal;
 public class Producto {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "codigo")
-    private Integer id;
+    @GeneratedValue(strategy = GenerationType.IDENTITY)    
+    private Integer codigo;
     
     @Column(length = 50, nullable = false)
     private String nombre;
@@ -29,6 +28,9 @@ public class Producto {
     @Column(precision = 8, scale = 2)
     private BigDecimal precio;
 
+    @Column
+    private Integer stock;
+    
     public Producto() {
     }
 
@@ -37,18 +39,17 @@ public class Producto {
         this.precio = precio;
         this.stock = stock;
     }
-     
+
+    public Integer getCodigo() {
+        return codigo;
+    }
+
+    public void setCodigo(Integer codigo) {
+        this.codigo = codigo;
+    }
+           
+
     
-    @Column
-    private Integer stock;
-
-    public Integer getId() {
-        return id;
-    }
-
-    public void setId(Integer id) {
-        this.id = id;
-    }
 
     public String getNombre() {
         return nombre;

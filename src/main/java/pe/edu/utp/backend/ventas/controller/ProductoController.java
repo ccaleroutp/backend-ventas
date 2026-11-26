@@ -61,7 +61,7 @@ public class ProductoController {
         if (productoOptional.isPresent()) {
             Producto productoBD = productoOptional.get();
             
-            productoBD.setId(id);
+            productoBD.setCodigo(id);
             
             productoBD.setNombre(producto.getNombre());
             productoBD.setPrecio(producto.getPrecio());
